@@ -1,0 +1,66 @@
+@font-face {
+  font-family: "Manrope";
+  src: url("./fonts/manrope-800.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Colors */
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  --color-blue-950: #202733;
+  --color-blue-900: #313a48;
+  --color-blue-600: #4f5d74;
+  --color-blue-200: #cee3e9;
+
+  --color-green-300: #53ffaa;
+
+  /* Typography */
+  --font-family: "Manrope", sans-serif;
+  --font-weight: 800;
+  --line-height: 1.35;
+
+  --font-size-1: 1.75rem;
+  --font-size-2: 1.5rem;
+  --font-size-3: 0.8125rem;
+
+  --letter-spacing-1: -0.3px;
+  --letter-spacing-2: -0.3px;
+  --letter-spacing-3: 4px;
+
+  /* Spacing */
+  --spacing-0: 0;
+  --spacing-200: 16px;
+  --spacing-300: 24px;
+  --spacing-400: 32px;
+  --spacing-500: 40px;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img,
+picture,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+button {
+  border: none;
+  background: none;
+  font: inherit;
+  color: inherit;
+}
