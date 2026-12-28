@@ -30,8 +30,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: Coming soon.
-- Live Site URL: Coming soon.
+- Solution URL: [Advice Generator Solution](https://www.frontendmentor.io/solutions/advice-generator-app-with-vanilla-javascript-fetch-api-and-css-grid-XqD5JP-0bY)
+- Live Site URL: [Advice Generator App](https://fm-advice-gen-app.netlify.app/)
 
 ## My process
 
