@@ -127,6 +127,8 @@ body {
   font-weight: var(--font-weight);
   letter-spacing: var(--letter-spacing-1);
   line-height: var(--line-height);
+  min-height: 3lh;
+  align-content: center;
 }
 
 @media (width >= 48rem) {
@@ -135,11 +137,11 @@ body {
   }
 }
 
-.card__text::before {
+.card__text:not(:empty)::before {
   content: open-quote;
 }
 
-.card__text::after {
+.card__text:not(:empty)::after {
   content: close-quote;
 }
 

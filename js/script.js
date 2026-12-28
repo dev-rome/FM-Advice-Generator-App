@@ -20,7 +20,11 @@ async function getAdviceData() {
 
 async function showAdvice() {
     const slip = await getAdviceData();
-    if (!slip) return;
+    if (!slip) {
+        adviceId.textContent = "";
+        adviceMessage.textContent = "Something went wrong. Please try again.";
+        return;
+    }
     adviceId.textContent = slip.id;
     adviceMessage.textContent = slip.advice;
 }
